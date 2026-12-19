@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>생신언제지 가족 생신 공유</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fff7f2;
+      --card: #ffffff;
+      --ink: #3f2924;
+      --muted: #8c675e;
+      --accent: #b84336;
+      --stroke: #eed5cc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a120f;
+        --card: #2a1f1c;
+        --ink: #fff6f2;
+        --muted: #d7b7ae;
+        --accent: #e16a55;
+        --stroke: #5a423b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    main {
+      width: min(420px, 100%);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 24px;
+      padding: 28px 22px;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.03em; }
+    p { line-height: 1.5; margin: 0 0 16px; }
+    .count { font-size: 22px; font-weight: 800; color: var(--accent); margin-bottom: 18px; }
+    a.button {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-weight: 700;
+      margin-top: 10px;
+    }
+    a.primary { background: var(--accent); color: white; }
+    a.secondary { background: transparent; color: var(--accent); border: 1px solid var(--stroke); }
+    .note { color: var(--muted); font-size: 14px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">생신언제지</h1>
+    <p id="lead">가족이 보낸 생신 링크예요.</p>
+    <div class="count" id="count">공유된 기념일을 확인하고 있어요.</div>
+    <a class="button primary" id="open" href="birthdaywhen://share">생신언제지 앱에서 열기</a>
+    <a class="button secondary" id="store" href="https://apps.apple.com/app/id6835401578">App Store에서 설치하기</a>
+    <p class="note" id="note">날짜는 링크 안에만 들어 있고, 이 페이지는 서버로 보내지 않아요.</p>
+  </main>
+  <script>
+    (function () {
+      var korean = (navigator.language || "").toLowerCase().indexOf("ko") === 0;
+      var copy = korean ? {
+        title: "생신언제지",
+        lead: "가족이 보낸 생신 링크예요.",
+        waiting: "공유된 기념일을 확인하고 있어요.",
+        count: function (n) { return "가족 생신 " + n + "개가 들어 있어요."; },
+        bad: "이 링크에서는 기념일을 읽지 못했어요.",
+        open: "생신언제지 앱에서 열기",
+        store: "App Store에서 설치하기",
+        note: "날짜는 링크 안에만 들어 있고, 이 페이지는 서버로 보내지 않아요."
+      } : {
+        title: "BirthdayWhen",
+        lead: "A family member shared birthday dates with you.",
+        waiting: "Reading the shared dates.",
+        count: function (n) { return n + " family dates are in this link."; },
+        bad: "This link does not contain readable dates.",
+        open: "Open in BirthdayWhen",
+        store: "Install from the App Store",
+        note: "The dates stay in the link. This page does not send them to a server."
+      };
+
+      document.documentElement.lang = korean ? "ko" : "en";
+      document.getElementById("title").textContent = copy.title;
+      document.getElementById("lead").textContent = copy.lead;
+      document.getElementById("open").textContent = copy.open;
+      document.getElementById("store").textContent = copy.store;
+      document.getElementById("note").textContent = copy.note;
+
+      function payloadFromLocation() {
+        var hash = (location.hash || "").replace(/^#/, "");
+        if (hash) return hash;
+        var params = new URLSearchParams(location.search);
+        return params.get("p") || params.get("payload") || "";
+      }
+
+      function decodePayload(payload) {
+        var base64 = payload.replace(/-/g, "+").replace(/_/g, "/");
+        while (base64.length % 4) base64 += "=";
+        var binary = atob(base64);
+        var bytes = new Uint8Array(binary.length);
+        for (var i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        return JSON.parse(new TextDecoder().decode(bytes));
+      }
+
+      var payload = payloadFromLocation();
+      var open = document.getElementById("open");
+      open.href = "birthdaywhen://share" + (payload ? "#" + payload : "");
+
+      var count = document.getElementById("count");
+      if (!payload) {
+        count.textContent = copy.bad;
+        return;
+      }
+      try {
+        var data = decodePayload(payload);
+        var events = data && data.e;
+        if (!events || !events.length) {
+          count.textContent = copy.bad;
+          return;
+        }
+        count.textContent = copy.count(events.length);
+      } catch (error) {
+        count.textContent = copy.bad;
+      }
+    })();
+  </script>
+</body>
+</html>

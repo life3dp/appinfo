@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "3D83P62366.com.life3dp.familydays",
+        "paths": [
+          "/appinfo/birthdaywhen/share*"
+        ]
+      }
+    ]
+  }
+}
