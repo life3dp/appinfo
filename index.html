@@ -27,6 +27,8 @@
   .toc small { display:block; color:var(--muted); font-weight:400; }
   section.app, section#support, section#common { border-top:1px solid var(--line); margin-top:40px; padding-top:28px; scroll-margin-top:12px; }
   [id] { scroll-margin-top:12px; }
+  .anchor-alias { display:block; height:0; }
+  #support h3[id$="-faq"], #support h3.appfaq { margin-top:36px; }
   .lang { display:inline-block; font-size:0.75rem; font-weight:700; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:1px 7px; margin:22px 0 0; }
   .box { background:var(--card); border-radius:12px; padding:14px 16px; margin:12px 0; }
   .box ul { margin:4px 0 0; }
@@ -48,8 +50,8 @@
     <p class="meta">스피드아이 개정일 / SpeedEye revision date: 2026-12-12</p>
     <p class="meta">마이OX퀴즈(MyOXQuiz) 시행일 / MyOXQuiz effective date: 2026-12-16 (KST)</p>
     <p class="meta">SleepEar 시행일 / SleepEar effective date: 2026-12-19</p>
-    <p>이 페이지는 개인 개발자 life3dp가 만든 무료 iOS 앱의 개인정보 처리방침이자 고객 지원 페이지입니다. 스피드아이, 생신언제지, 몇살이지 세 앱은 아래 공통 원칙을 따릅니다. 마이OX퀴즈(MyOXQuiz)는 <a href="#fatechoice-privacy">별도 방침</a>과 <a href="#fatechoice-support">별도 지원</a>을 따릅니다. SleepEar는 <a href="#sleepear-privacy">별도 방침</a>과 <a href="#sleepear-support">별도 지원</a>을 따릅니다. 한국어 다음에 영어가 이어집니다. 스피드아이 섹션은 1.6 개정에 맞춰 일본어·프랑스어와 중국어 간체도 함께 실었습니다. SleepEar 섹션은 한국어, 영어, 일본어, 프랑스어로 실었습니다. 앱 화면 언어는 한국어, 영어, 일본어, 프랑스어입니다.<br>
-    <span lang="en">This page is the privacy policy and support page for free iOS apps made by life3dp, an individual developer. SpeedEye, BirthdayWhen, and HowOld follow the shared principles below. MyOXQuiz (마이OX퀴즈) follows a <a href="#fatechoice-privacy">separate policy</a> and <a href="#fatechoice-support">separate support section</a>. SleepEar follows a <a href="#sleepear-privacy">separate policy</a> and <a href="#sleepear-support">separate support section</a>. Korean comes first, followed by English. The SpeedEye section also includes Japanese, French, and Simplified Chinese after the 1.6 revision. The SleepEar section is published in Korean, English, Japanese, and French. The app’s UI languages are Korean, English, Japanese, and French.</span></p>
+    <p>이 페이지는 개인 개발자 life3dp가 만든 무료 iOS 앱의 개인정보 처리방침이자 고객 지원 페이지입니다. life3dp의 모든 앱은 아래 공통 원칙을 따르며, 앱마다 다른 권한과 저장 방식은 각 앱의 개인정보 처리방침에 적었습니다. 고객 지원은 모든 앱이 <a href="#support">하나의 고객 지원 섹션</a>을 함께 사용합니다. 한국어 다음에 영어가 이어집니다. 스피드아이 섹션은 한국어, 영어, 일본어, 프랑스어로 실었습니다. SleepEar 섹션은 한국어, 영어, 일본어, 프랑스어로 실었습니다. 앱 화면 언어는 한국어, 영어, 일본어, 프랑스어입니다.<br>
+    <span lang="en">This page is the privacy policy and support page for free iOS apps made by life3dp, an individual developer. All apps by life3dp follow the shared principles below, and each app’s privacy policy describes the permissions and storage specific to that app. Support for every app is handled in <a href="#support">one customer support section</a>. Korean comes first, followed by English. The SpeedEye section is published in Korean, English, Japanese, and French. The SleepEar section is published in Korean, English, Japanese, and French. The app’s UI languages are Korean, English, Japanese, and French.</span></p>
     <ul class="toc">
       <li><a href="#speedeye">스피드아이<small>SpeedEye · GPS 속도계</small></a></li>
       <li><a href="#birthdaywhen">생신언제지<small>BirthdayWhen · 음력 생일 D-day</small></a></li>
@@ -57,34 +59,34 @@
       <li><a href="#fatechoice">마이OX퀴즈<small>MyOXQuiz · 로컬 O/X 파티</small></a></li>
       <li><a href="#scan3d">3DScan<small>3DScan-life3dp · 3D 스캔</small></a></li>
       <li><a href="#sleepear">SleepEar<small>SleepEar · 수면·소리 구간 녹음</small></a></li>
-      <li><a href="#support">고객 지원 · 문의<small>Support · FAQ · Contact</small></a></li>
-      <li><a href="#fatechoice-support">마이OX퀴즈 지원<small>MyOXQuiz · Support</small></a></li>
-      <li><a href="#sleepear-support">SleepEar 지원<small>SleepEar · Support</small></a></li>
+      <li><a href="#support">고객 지원 · 문의<small>모든 앱 공통 · All apps · FAQ · Contact</small></a></li>
     </ul>
   </header>
 
   <!-- ===================== 공통 / Common ===================== -->
   <section id="common">
-    <h2>세 앱 공통 원칙 · Common to all three apps</h2>
+    <h2>모든 앱 공통 원칙 · Common to all apps</h2>
     <span class="lang">한국어</span>
     <div class="box">
       <ul>
-        <li>세 앱 모두 <strong>완전 무료</strong>이며 광고, 앱 내 구매, 회원가입(계정)이 없습니다.</li>
+        <li>life3dp의 모든 앱은 <strong>완전 무료</strong>이며 광고, 앱 내 구매, 회원가입(계정)이 없습니다.</li>
         <li>개발자는 어떤 개인정보도 <strong>수집·저장·전송하지 않습니다</strong>. 사용자가 입력하거나 앱이 기록한 정보는 사용자의 iPhone 안에만 있고, 개발자는 볼 수 없습니다.</li>
         <li>분석, 추적, 광고, 크래시 리포트용 제3자 SDK를 넣지 않았으며, 다른 회사의 앱·웹사이트와 연결해 사용자를 추적하지 않습니다.</li>
         <li>개인정보를 제3자에게 제공하거나 판매하지 않습니다.</li>
         <li>앱을 삭제하면 그 앱이 기기에 저장한 모든 데이터(홈 화면 위젯용 데이터 포함)가 함께 삭제됩니다.</li>
-        <li><strong>아동</strong>: 세 앱은 누구의 개인정보도 수집하지 않으므로, 아동을 포함해 어떤 사용자의 정보도 개발자나 제3자와 공유되지 않습니다. 공유할 아동의 데이터 자체가 없습니다.</li>
+        <li>앱마다 사용하는 권한(위치, 카메라, 마이크 등)과 저장 방식(예: 사용자 본인의 iCloud)은 각 앱의 개인정보 처리방침에 따로 적었습니다.</li>
+        <li><strong>아동</strong>: life3dp의 앱은 누구의 개인정보도 수집하지 않으므로, 아동을 포함해 어떤 사용자의 정보도 개발자나 제3자와 공유되지 않습니다. 공유할 아동의 데이터 자체가 없습니다.</li>
       </ul>
     </div>
     <span class="lang">English</span>
     <div class="box" lang="en">
       <ul>
-        <li>All three apps are <strong>completely free</strong>: no ads, no in-app purchases, and no account or sign-up.</li>
+        <li>All apps by life3dp are <strong>completely free</strong>: no ads, no in-app purchases, and no account or sign-up.</li>
         <li>The developer <strong>does not collect, store, or transmit</strong> any personal data. Anything you enter or the app records stays on your iPhone, and the developer cannot see it.</li>
         <li>No third-party SDKs for analytics, tracking, advertising, or crash reporting are included, and you are not tracked across other companies’ apps or websites.</li>
         <li>We do not share or sell personal data to anyone.</li>
         <li>Deleting an app deletes all data that app stored on the device, including data used by its Home Screen widget.</li>
+        <li>Permissions used by each app (location, camera, microphone, and so on) and how it stores data (for example, your own iCloud) are described in that app’s privacy policy.</li>
         <li><strong>Children</strong>: Because none of the apps collect personal data from anyone, no data about any user, including children, is shared with the developer or any third party. There is simply no children’s data to share.</li>
       </ul>
     </div>
@@ -384,77 +386,6 @@
       <p>Veuillez utiliser l'adresse e-mail indiquée dans la section <a href="#support">Assistance</a> ci-dessous.</p>
       </div>
 
-      <span class="lang">简体中文</span>
-      <div lang="zh-Hans">
-      <h3>SpeedEye 隐私政策</h3>
-      <div class="box">
-        <strong>摘要</strong>
-        <ul>
-          <li>SpeedEye 不会向开发者收集或传输任何个人信息。没有开发者服务器。</li>
-          <li>位置信息（GPS）仅在记录行程期间使用（从开始到结束）。只打开应用而没有开始行程时，不会开启定位。仅请求<strong>“使用 App 期间”</strong>的权限。</li>
-          <li>如果设备已使用你的 Apple ID 登录 iCloud，且未暂停同步，已结束的行程记录（含路线）只会保存在<strong>你本人 Apple ID 的 iCloud 私人存储</strong>中。开发者无法查看这些内容。</li>
-          <li>“显示天气”在全新安装时<strong>默认开启</strong>。可在设置中关闭，已保存的选择会保留。开启时，仅在行程中将当前位置发送给 Apple 天气（WeatherKit），用于显示气温、湿度和风。在附近 3 公里内最多每 10 分钟请求一次；如果移动 3 公里或以上，可能会更早再次请求。关闭后即停止请求。不会发送到开发者服务器。</li>
-          <li>没有注册账号、广告、App 内购买、分析或跟踪工具，也没有第三方 SDK。也没有相机功能。</li>
-        </ul>
-      </div>
-      <h4>1. 位置信息</h4>
-      <ul>
-        <li>使用 iPhone 的位置信息（GPS）计算当前速度、行驶距离、路线以及平均/最高速度。</li>
-        <li>仅请求<strong>“使用 App 期间”</strong>的权限（不会请求“始终”）。</li>
-        <li>只有在你于应用中点按“开始”，或通过 Siri、“快捷指令”开始行程之后，才会在点按“到达”或通过 Siri、“快捷指令”结束之前于后台继续接收位置，以便屏幕关闭或切换到其他 App 时仍能继续记录（顶部会显示位置使用提示）。没有正在记录的行程时不使用位置，只打开应用不会开启 GPS。</li>
-        <li>行程记录（含路线）默认保存在设备上的 App 存储中，不会发送到开发者服务器。</li>
-        <li>如果打开了“显示天气”，仅在行程中会将当前坐标发送给 Apple 天气（WeatherKit）以获取天气。在附近 3 公里内最多每 10 分钟请求一次；如果移动 3 公里或以上，可能会更早再次请求。关闭后即停止请求。不会发送到开发者服务器。</li>
-      </ul>
-      <h4>Siri 与快捷指令</h4>
-      <p>自 1.3 起，你可以通过 Siri 或“快捷指令”应用开始、结束行程，或查询行程状态。这些操作在设备本地执行，并使用与原来相同的<strong>“使用 App 期间”</strong>位置权限。SpeedEye 不会接收或存储语音录音。语音请求由 Apple 根据<a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>处理。仅在行程开始至结束之间进行后台记录。</p>
-      <h4>2. 保存在设备上的信息</h4>
-      <ul>
-        <li>行程记录：出发和到达时间、行驶和停车时间、距离、平均/最高速度、路线、速度图表，以及最大上坡、下坡坡度和左右最大侧倾；若该行程已收到天气，还可能附带气温、湿度、风及来源信息。</li>
-        <li>侧倾（左右倾斜）和俯仰（上坡、下坡坡度）由设备的运动传感器测量。无需额外权限。</li>
-        <li>在 1.3 之前记录的部分行程中，可能仍保留当时功能所保存的油耗数字。该功能已不在当前应用中；这些数字仍仅存储在本机以及（若已同步）你本人的 iCloud 中，与之前相同。</li>
-        <li>设置：速度表设计、单位（距离和气温）、语言、“显示天气”、“停车超过10分钟则自动结束”、暂停同步、“删除行程记录前确认”。</li>
-        <li>这些信息保存在你的设备上，开发者无法查看。</li>
-        <li>在行程结果中点按分享后，报告图片会在这台设备上生成。其中可包含统计数据、速度图表、（如已收到）该行程的天气数字及 Apple 天气来源，以及在“包含路线地图”开启时（默认开启）用 Apple 地图在本机生成的路线快照。图片不会写出坐标数字。只有在你通过 iOS 共享表选择发送对象后才会分享，不会发送给开发者。</li>
-        <li>数据回顾：仅使用已保存在这台设备上的行程记录，在本机生成按日、周、月的路线地图、回放和 9:16 视频。摘要缓存在这台设备上，不会发送到服务器；家附近区域默认隐藏。无需新的权限；只有在将视频保存到照片时，才使用现有的“添加照片”权限。不会发送给开发者。</li>
-      </ul>
-      <h4>3. iCloud 同步</h4>
-      <ul>
-        <li>已结束的行程可能会保存到 Apple CloudKit 私人数据库（容器 <strong>iCloud.com.life3dp.speedeye</strong>）。应用不使用公共数据库。</li>
-        <li>没有应用账号。设备必须使用同一 Apple ID 登录 iCloud。</li>
-        <li>设置 › 同步 中的“暂停同步”默认关闭。已登录且未暂停时，已结束的行程会同步。暂停后，新行程只留在这台设备上，已经在 iCloud 中的记录保持不变。</li>
-        <li>会同步的内容：已结束的行程（时间、距离、速度、路线、坡度和侧倾的最大值，以及若已收到则包括该行程的天气）。</li>
-        <li>不同步的内容：语言、单位、速度表设计，以及尚未结束的行程。</li>
-        <li>记录只存在于你本人的私人 iCloud 中。开发者无法汇总查看其他用户的私人记录。由 Apple 托管的数据适用 Apple 的政策。</li>
-      </ul>
-      <h4>4. Apple 天气（WeatherKit）</h4>
-      <ul>
-        <li>“显示天气”在全新安装时默认开启。可在 设置 › 驾驶 中关闭，已保存的选择会保留。关闭后即停止请求。</li>
-        <li>打开后，行程界面会显示气温、湿度和风。仅当该位置支持且存在内容时，才可能显示官方气象预警。</li>
-        <li>当前位置只会发送给 Apple 天气，不会发送到开发者服务器。Apple 的处理方式见 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a> 和 <a href="https://www.apple.com/legal/privacy/data/en/weather-data/">天气数据与隐私</a>。</li>
-        <li>显示数字时，会同时显示 Apple 天气标识和法律来源链接。如果无法确认来源，则不显示数字。</li>
-      </ul>
-      <h4>5. 外部连接</h4>
-      <ul>
-        <li>SpeedEye 不与开发者服务器交换任何数据。</li>
-        <li>地图使用 Apple 地图（MapKit）显示，显示过程遵循 Apple 的隐私政策。</li>
-        <li>分享图片中的路线地图快照也是用 Apple 地图（MapKit）在这台设备上生成的。在你通过 iOS 共享表选择发送对象之前不会离开应用，也不会发送给开发者。</li>
-        <li>已登录 iCloud 时使用 CloudKit；打开“显示天气”时使用 WeatherKit。二者都是 Apple 服务，不经过开发者服务器。</li>
-      </ul>
-      <h4>6. 向第三方提供、广告与分析</h4>
-      <p>我们不会向第三方提供或出售个人信息。应用不包含用于广告、分析、跟踪或崩溃报告的第三方 SDK。</p>
-      <h4>7. 权限管理与删除</h4>
-      <ul>
-        <li>可随时在 iPhone 的<strong>设置 › 隐私与安全性 › 定位服务 › SpeedEye</strong> 中更改位置权限。</li>
-        <li>可在应用的“行程记录”列表中滑动删除行程；删除后相应路线数据也会一并删除。若同步处于活动状态，使用同一 Apple ID 的其他设备上也会删除。如果在暂停同步后删除，恢复同步时也会在其他设备上删除。</li>
-        <li>删除应用会删除设备上存储的数据。仅删除应用不会清除已经上传到 iCloud 的记录。你可以在应用中删除相应行程，或使用 Apple 为该账户提供的 iCloud 管理方式处理。</li>
-      </ul>
-      <h4>8. 儿童</h4>
-      <p>SpeedEye 不以儿童为对象，也不会为开发者收集任何人的个人信息，因此没有可与开发者共享的儿童数据。</p>
-      <h4>9. 变更</h4>
-      <p>若本政策发生变化，将在此页面与新的修订日期一并公布。本 SpeedEye 章节的修订日期为 2026-12-12。</p>
-      <h4>10. 联系</h4>
-      <p>请使用下方<a href="#support">客户支持</a>部分的电子邮件与我们联系。</p>
-      </div>
     </div>
     <p class="top"><a href="#top">↑ 맨 위로 · Top</a></p>
   </section>
@@ -1105,16 +1036,24 @@
     <p class="top"><a href="#top">↑ 맨 위로 · Top</a></p>
   </section>
 
-  <!-- ===================== Support ===================== -->
+  <!-- ===================== Support (unified for all life3dp apps) ===================== -->
   <section id="support">
+    <!-- Legacy per-app support anchors kept so existing App Store / in-app links keep working -->
+    <span id="fatechoice-support" class="anchor-alias"></span>
+    <span id="sleepear-support" class="anchor-alias"></span>
     <h2>고객 지원 · 문의 <span class="meta">Support &amp; Contact</span></h2>
+    <p class="meta">life3dp의 모든 앱 공통 고객 지원 · One support contact for every app by life3dp</p>
     <span class="lang">한국어</span>
-    <p>앱 사용 중 궁금한 점, 오류 신고, 제안은 아래 이메일로 보내 주세요. 앱 이름(스피드아이 / 생신언제지 / 몇살이지), iPhone 모델, iOS 버전을 함께 적어 주시면 빠르게 확인할 수 있습니다.</p>
-    <p lang="en">For questions, bug reports, or suggestions, please email us. Including the app name (SpeedEye / BirthdayWhen / HowOld), your iPhone model, and iOS version helps us respond faster.</p>
+    <p>스피드아이, 생신언제지, 몇살이지, 마이OX퀴즈(MyOXQuiz), 3DScan, SleepEar 등 life3dp의 모든 앱에 대한 문의, 오류 신고, 제안은 아래 이메일 한 곳으로 보내 주세요. <strong>앱 이름, iPhone 모델, iOS 버전</strong>을 함께 적어 주시면 빠르게 확인할 수 있습니다.</p>
+    <p lang="en">For questions, bug reports, or suggestions about any app by life3dp — SpeedEye, BirthdayWhen, HowOld, MyOXQuiz (마이OX퀴즈), 3DScan, SleepEar — please email the single address below. Including the <strong>app name, your iPhone model, and iOS version</strong> helps us respond faster.</p>
     <div class="box">
       <p class="contact">이메일 · Email: <a href="mailto:feelfineart@gmail.com">feelfineart@gmail.com</a></p>
       <p class="meta">개발자 · Developer: life3dp</p>
     </div>
+    <span class="lang">日本語</span>
+    <p lang="ja">life3dpのすべてのアプリ（SpeedEye、BirthdayWhen、HowOld、MyOXQuiz、3DScan、SleepEar）についての質問、不具合の報告、提案は、上のメールアドレスまでお送りください。<strong>アプリ名、iPhoneのモデル、iOSのバージョン</strong>を書いていただくと確認しやすくなります。</p>
+    <span class="lang">Français</span>
+    <p lang="fr">Pour toute question, signalement de bug ou suggestion concernant une app de life3dp (SpeedEye, BirthdayWhen, HowOld, MyOXQuiz, 3DScan, SleepEar), écrivez à l’adresse e-mail ci-dessus. Indiquer <strong>le nom de l’app, le modèle d’iPhone et la version d’iOS</strong> aide à répondre plus vite.</p>
 
     <h3 id="faq">자주 묻는 질문 · FAQ</h3>
     <span class="lang">한국어</span>
@@ -1140,7 +1079,7 @@
     </details>
     <details>
       <summary>광고나 유료 기능이 있나요?</summary>
-      <p>없습니다. 세 앱 모두 완전 무료이며 광고, 앱 내 구매, 회원가입이 없습니다.</p>
+      <p>없습니다. life3dp의 모든 앱은 완전 무료이며 광고, 앱 내 구매, 회원가입이 없습니다.</p>
     </details>
 
     <span class="lang">English</span>
@@ -1167,22 +1106,12 @@
     </details>
     <details>
       <summary>Are there ads or paid features?</summary>
-      <p>No. All three apps are completely free, with no ads, in-app purchases, or accounts.</p>
+      <p>No. All apps by life3dp are completely free, with no ads, in-app purchases, or accounts.</p>
     </details>
     </div>
-    <p class="top"><a href="#top">↑ 맨 위로 · Top</a></p>
-  </section>
 
-  <!-- ===================== MyOXQuiz support ===================== -->
-  <section class="app" id="fatechoice-support">
-    <h2>마이OX퀴즈 고객 지원 <span class="meta">MyOXQuiz Support</span></h2>
-    <span class="lang">한국어</span>
-    <p>마이OX퀴즈(MyOXQuiz, 홈 화면 이름 마이OX / My OX)에 대한 문의, 오류 신고, 제안은 아래 이메일로 보내 주세요. 앱 이름, iPhone 모델, iOS 버전을 함께 적어 주시면 확인에 도움이 됩니다. 이 페이지에는 집 주소와 전화번호를 올리지 않습니다.</p>
-    <p lang="en">For questions, bug reports, or suggestions about MyOXQuiz (마이OX퀴즈; home screen name My OX / 마이OX), email the address below. The app name, iPhone model, and iOS version help a reply. This page does not publish a home address or a phone number.</p>
-    <div class="box">
-      <p class="contact">이메일 · Email: <a href="mailto:feelfineart@gmail.com">feelfineart@gmail.com</a></p>
-      <p class="meta">개발자 · Developer: life3dp · 앱 · App: 마이OX퀴즈 / MyOXQuiz</p>
-    </div>
+    <h3 class="appfaq">앱별 자주 묻는 질문 · FAQ by app</h3>
+    <p class="meta">스피드아이 · 생신언제지 · 몇살이지: 위 자주 묻는 질문 / SpeedEye · BirthdayWhen · HowOld: see the FAQ above.</p>
 
     <h3 id="fatechoice-faq">마이OX퀴즈 자주 묻는 질문 · FAQ</h3>
     <span class="lang">한국어</span>
@@ -1229,19 +1158,6 @@
       <summary>Are there ads, purchases, or an account?</summary>
       <p>No. There are no ads, no in-app purchases, no app sign-up, and no online play.</p>
     </details>
-    </div>
-    <p class="top"><a href="#fatechoice-privacy">↑ 마이OX퀴즈 방침 · MyOXQuiz privacy</a> · <a href="#top">맨 위로 · Top</a></p>
-  </section>
-
-  <!-- ===================== SleepEar support ===================== -->
-  <section class="app" id="sleepear-support">
-    <h2>SleepEar 고객 지원 <span class="meta">SleepEar Support</span></h2>
-    <span class="lang">한국어</span>
-    <p>SleepEar(수면·소리 구간 감지 녹음 앱)에 대한 문의, 오류 신고, 제안은 아래 이메일로 보내 주세요. 앱 이름, iPhone 모델, iOS 버전을 함께 적어 주시면 확인에 도움이 됩니다. 이 페이지에는 집 주소와 전화번호를 올리지 않습니다.</p>
-    <p lang="en">For questions, bug reports, or suggestions about SleepEar (the sleep and sound-segment detection recording app), email the address below. The app name, iPhone model, and iOS version help a reply. This page does not publish a home address or a phone number.</p>
-    <div class="box">
-      <p class="contact">이메일 · Email: <a href="mailto:feelfineart@gmail.com">feelfineart@gmail.com</a></p>
-      <p class="meta">개발자 · Developer: life3dp · 앱 · App: SleepEar · 번들 ID · Bundle ID: com.life3dp.sleepear</p>
     </div>
 
     <h3 id="sleepear-faq">SleepEar 자주 묻는 질문 · FAQ</h3>
@@ -1340,7 +1256,8 @@
       <p>Non. SleepEar est entièrement gratuit, sans publicité, sans achat intégré et sans compte ni inscription.</p>
     </details>
     </div>
-    <p class="top"><a href="#sleepear-privacy">↑ SleepEar 방침 · SleepEar privacy</a> · <a href="#top">맨 위로 · Top</a></p>
+
+    <p class="top"><a href="#top">↑ 맨 위로 · Top</a></p>
   </section>
 
   <footer>
