@@ -301,12 +301,22 @@
   .facts { margin:20px 0 8px; }
   .facts h2 { font-size:1.15rem; margin:0 0 6px; }
   .facts-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:10px 0 0; border:1px solid var(--line); border-radius:12px; background:var(--card); }
-  .facts table { width:100%; min-width:760px; border-collapse:collapse; font-size:0.86rem; }
-  .facts th, .facts td { border-bottom:1px solid var(--line); padding:10px 12px; vertical-align:top; text-align:left; }
+  .facts table { width:100%; border-collapse:collapse; font-size:0.86rem; table-layout:fixed; }
+  .facts th, .facts td { border-bottom:1px solid var(--line); padding:10px 12px; vertical-align:top; text-align:left; word-break:keep-all; overflow-wrap:break-word; }
   .facts th { color:var(--muted); font-weight:700; background:var(--card); }
   .facts td { background:var(--bg); }
   .facts tr:last-child td { border-bottom:0; }
-  .facts a { white-space:nowrap; }
+  .facts th:nth-child(1), .facts td:nth-child(1) { width:16%; }
+  .facts th:nth-child(2), .facts td:nth-child(2) { width:18%; }
+  .facts th:nth-child(3), .facts td:nth-child(3) { width:32%; }
+  .facts th:nth-child(4), .facts td:nth-child(4) { width:18%; }
+  .facts th:nth-child(5), .facts td:nth-child(5) { width:16%; }
+  .facts a { white-space:normal; }
+  .facts-hint { display:none; }
+  @media (max-width: 720px) {
+    .facts table { min-width:680px; table-layout:auto; }
+    .facts-hint { display:block; margin:8px 0 0; }
+  }
 </style>
 </head>
 <body>
@@ -333,6 +343,7 @@
       <h2 id="facts-title">6개 앱 한눈에 보기 · 6-app quick facts</h2>
       <p class="meta">life3dp의 무료 iOS 앱입니다. 광고, 앱 내 구매, 로그인이 없고, App Store 개인정보 표시는 데이터가 수집되지 않음입니다.<br>
       <span lang="en">Free iOS apps by life3dp. No ads, no in-app purchases, no login. App Store privacy label: Data Not Collected.</span></p>
+      <p class="meta facts-hint">표를 옆으로 밀어 나머지 열을 볼 수 있습니다. · Swipe the table sideways to see every column.</p>
       <div class="facts-wrap">
         <table>
           <thead>
