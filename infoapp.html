@@ -287,37 +287,38 @@
         <strong>요약</strong>
         <ul>
           <li>몇살이지는 개발자에게 어떤 개인정보도 수집·전송하지 않습니다.</li>
-          <li>입력한 이름과 생년월일은 <strong>이 기기 안에만</strong> 저장됩니다.</li>
-          <li>인터넷 통신, 권한 요청, 회원가입, 광고, 앱 내 구매, 분석·추적 도구, 제3자 라이브러리가 없습니다.</li>
+          <li>입력한 이름과 생년월일은 사용자의 기기와 사용자 본인의 개인 iCloud에 저장됩니다.</li>
+          <li>앱 회원가입, 광고, 앱 내 구매, 분석·추적 도구, 제3자 라이브러리가 없습니다.</li>
         </ul>
       </div>
       <h4>1. 앱에 입력하는 정보</h4>
       <ul>
         <li>사람을 등록할 때 이름(또는 별칭)과 생년월일을 입력합니다.</li>
-        <li>만 나이, 세는 나이(한국 나이), 연 나이, 학년(한국 학제 기준), 생일 D-day는 모두 기기 안에서 계산되며 인터넷 연결이 필요하지 않습니다.</li>
-        <li>이 정보는 Apple의 SwiftData로 기기 안의 앱 저장소에만 저장되며(iCloud 동기화 없음), 개발자나 외부 서버로 전송되지 않습니다. 개발자는 이 정보를 볼 수 없습니다.</li>
+        <li>만 나이, 세는 나이(한국 나이), 연 나이, 학년(한국 학제 기준), 생일 D-day는 모두 기기 안에서 계산됩니다.</li>
+        <li>이 정보는 Apple의 SwiftData로 기기에 저장되고, Apple의 CloudKit을 통해 사용자 본인의 개인 iCloud(개인 데이터베이스)에 저장·동기화됩니다. 같은 iCloud 계정으로 로그인한 iPhone끼리 목록이 동기화되며, 기기를 바꾸거나 앱을 다시 설치해도 목록을 유지할 수 있습니다. 개발자는 서버를 운영하지 않으며 이 정보를 볼 수 없습니다.</li>
       </ul>
       <h4>2. 홈 화면 위젯</h4>
-      <p>홈 화면 위젯에 나이를 보여 주기 위해, 앱은 이름과 생년월일의 사본을 같은 기기 안의 공유 폴더(App Group)에 저장하고 위젯이 이를 읽습니다. 이 데이터는 기기 밖으로 나가지 않습니다.</p>
-      <h4>3. 권한 · 네트워크</h4>
+      <p>홈 화면 위젯에 나이를 보여 주기 위해, 앱은 이름과 생년월일의 사본을 같은 기기 안의 공유 폴더(App Group)에 저장하고 위젯이 이를 읽습니다.</p>
+      <h4>3. 공유와 가져오기</h4>
+      <p>사용자가 ‘공유하기’로 사람을 골라 직접 보낼 때만, 선택한 사람의 이름과 생년월일이 공유 글과 몇살이지 링크(howold://import/v1/...)에 담겨 사용자가 고른 메신저 등으로 전달됩니다. 이 전달은 개발자를 거치지 않습니다. 받은 사람이 링크를 열거나 공유 글을 붙여넣으면, 확인 화면을 거쳐 그 사람의 앱에 등록됩니다.</p>
+      <h4>4. 권한 · 네트워크</h4>
       <ul>
         <li>위치, 연락처, 사진, 알림 등 어떤 권한도 요청하지 않습니다.</li>
-        <li>인터넷으로 데이터를 보내거나 받지 않습니다. (앱 정보 화면의 ‘개인정보 처리방침’ 링크를 누르면 이 페이지가 열릴 뿐입니다.)</li>
+        <li>iCloud 동기화를 위해 Apple의 iCloud와 통신합니다. 개발자 서버와는 통신하지 않습니다. (앱 정보 화면의 ‘개인정보 처리방침’ 링크를 누르면 이 페이지가 열립니다.)</li>
       </ul>
-      <h4>4. 제3자 제공 · 광고 · 분석</h4>
+      <h4>5. 제3자 제공 · 광고 · 분석</h4>
       <p>개인정보를 제3자에게 제공하거나 판매하지 않습니다. 광고, 분석, 추적, 크래시 리포트용 SDK를 포함한 제3자 라이브러리를 사용하지 않습니다.</p>
-      <h4>5. 삭제</h4>
+      <h4>6. 삭제</h4>
       <ul>
-        <li>목록에서 사람을 왼쪽으로 밀어 삭제하면 그 사람의 정보가 앱과 위젯에서 함께 지워집니다.</li>
-        <li>앱을 삭제하면 위젯용 사본을 포함해 기기에 저장된 모든 데이터가 함께 삭제됩니다.</li>
+        <li>목록에서 사람을 왼쪽으로 밀어 삭제하면 그 사람의 정보가 앱과 위젯에서 지워지고, iCloud에 동기화된 사본에서도 삭제됩니다.</li>
+        <li>앱을 삭제하면 기기에 저장된 데이터(위젯용 사본 포함)는 삭제되지만, 사용자 개인 iCloud에 저장된 데이터는 남아 있을 수 있습니다. iCloud에 저장된 데이터는 iPhone의 설정 &gt; [사용자 이름] &gt; iCloud에서 관리할 수 있습니다.</li>
       </ul>
-      <h4>6. 아동</h4>
-      <p>몇살이지에는 자녀 등 아동의 이름과 생년월일을 입력할 수 있지만, 이 정보는 기기 안에만 있고 누구에게도 전송되지 않습니다. 앱은 누구의 개인정보도 수집하지 않으므로 공유할 아동의 데이터가 없습니다.</p>
-      <h4>7. 변경</h4>
+      <h4>7. 아동</h4>
+      <p>몇살이지에는 자녀 등 아동의 이름과 생년월일을 입력할 수 있지만, 이 정보는 사용자의 기기와 사용자 본인의 개인 iCloud에만 저장되고 개발자에게 전송되지 않습니다. 앱은 누구의 개인정보도 수집하지 않습니다.</p>
+      <h4>8. 변경</h4>
       <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.</p>
-      <h4>8. 문의</h4>
+      <h4>9. 문의</h4>
       <p>아래 <a href="#support">고객 지원</a> 섹션의 이메일로 연락해 주세요.</p>
-
       <span class="lang">English</span>
       <div lang="en">
       <h3>HowOld Privacy Policy</h3>
@@ -325,35 +326,37 @@
         <strong>Summary</strong>
         <ul>
           <li>HowOld does not collect or transmit any personal data to the developer.</li>
-          <li>Names and birthdates you enter are stored <strong>only on your device</strong>.</li>
-          <li>No network access, no permission requests, no account, no ads, no in-app purchases, no analytics or tracking, and no third-party libraries.</li>
+          <li>Names and birthdates you enter are stored on your device and in your own personal iCloud.</li>
+          <li>No app account, no ads, no in-app purchases, no analytics or tracking, and no third-party libraries.</li>
         </ul>
       </div>
       <h4>1. Information you enter</h4>
       <ul>
         <li>When you add a person, you enter a name (or nickname) and a date of birth.</li>
-        <li>International age (만 나이), Korean counting age (세는 나이), year age (연 나이), school grade (Korean school system), and birthday D-day are all calculated on the device; no internet connection is needed.</li>
-        <li>This information is stored only in the app’s on-device storage using Apple’s SwiftData (no iCloud sync) and is never sent to the developer or any server. The developer cannot see it.</li>
+        <li>International age (만 나이), Korean counting age (세는 나이), year age (연 나이), school grade (Korean school system), and birthday D-day are all calculated on the device.</li>
+        <li>This information is stored on the device using Apple’s SwiftData and is stored and synced to your own personal iCloud (private database) through Apple’s CloudKit. The list syncs between iPhones signed in to the same iCloud account, and you can keep it when you change devices or reinstall the app. The developer does not operate a server and cannot see this information.</li>
       </ul>
       <h4>2. Home Screen widgets</h4>
-      <p>To show ages on Home Screen widgets, the app saves a copy of the names and birthdates in a shared folder on the same device (App Group), which the widget reads. This data never leaves the device.</p>
-      <h4>3. Permissions and network</h4>
+      <p>To show ages on Home Screen widgets, the app saves a copy of the names and birthdates in a shared folder on the same device (App Group), which the widget reads.</p>
+      <h4>3. Sharing and importing</h4>
+      <p>Only when you choose people and send them yourself with “Share” are the selected people’s names and birthdates placed in a share message and a HowOld link (howold://import/v1/...) and delivered through the messenger or other app you choose. This delivery does not go through the developer. When the recipient opens the link or pastes the share message, the people are added to their app after a confirmation screen.</p>
+      <h4>4. Permissions and network</h4>
       <ul>
         <li>The app requests no permissions (no location, contacts, photos, notifications, etc.).</li>
-        <li>The app does not send or receive data over the internet. (Tapping “Privacy Policy” in the About screen simply opens this page.)</li>
+        <li>The app communicates with Apple’s iCloud for iCloud sync. It does not communicate with any developer server. (Tapping “Privacy Policy” in the About screen opens this page.)</li>
       </ul>
-      <h4>4. Sharing, advertising, analytics</h4>
-      <p>We do not share or sell personal data. The app uses no third-party libraries, including SDKs for advertising, analytics, tracking, or crash reporting.</p>
-      <h4>5. Deletion</h4>
+      <h4>5. Sharing with third parties, advertising, analytics</h4>
+      <p>We do not share or sell personal data to third parties. The app uses no third-party libraries, including SDKs for advertising, analytics, tracking, or crash reporting.</p>
+      <h4>6. Deletion</h4>
       <ul>
-        <li>Swipe left on a person in the list and delete to remove them from both the app and the widgets.</li>
-        <li>Deleting the app removes all data stored on the device, including the widget copy.</li>
+        <li>Swipe left on a person in the list and delete to remove that person’s information from the app and the widgets, and from the copy synced to iCloud.</li>
+        <li>Deleting the app removes the data stored on the device, including the widget copy, but data stored in your personal iCloud may remain. You can manage data stored in iCloud in Settings &gt; [your name] &gt; iCloud on your iPhone.</li>
       </ul>
-      <h4>6. Children</h4>
-      <p>You may enter a child’s name and birthdate in HowOld, but it stays on your device and is never sent to anyone. The app collects no personal data from anyone, so there is no children’s data to share.</p>
-      <h4>7. Changes</h4>
+      <h4>7. Children</h4>
+      <p>You may enter a child’s name and birthdate in HowOld, but this information is stored only on your device and in your own personal iCloud and is never sent to the developer. The app collects no personal data from anyone.</p>
+      <h4>8. Changes</h4>
       <p>Any changes will be posted on this page with a new effective date.</p>
-      <h4>8. Contact</h4>
+      <h4>9. Contact</h4>
       <p>Please use the email address in the <a href="#support">Support</a> section below.</p>
       </div>
     </div>
