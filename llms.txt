@@ -13,7 +13,7 @@ Verified App Store facts below come from Apple iTunes Lookup and the live App St
 GPS speedometer and trip computer for car, motorcycle, bus, train, bicycle, and other travel. Records speed, distance, time, route map, speed chart, roll/pitch, and optional Apple Weather. Data Review builds daily/weekly/monthly maps, replay, and 9:16 videos on the iPhone. Six speedometer designs, 3D driving map, Siri and Shortcuts, private iCloud sync for finished trips.
 
 - Price and privacy: Free, no ads, no login. Data Not Collected. GPS is used only while a trip is recording. If Show Weather is on, location goes only to Apple Weather during a trip. Finished trips may sync to the user’s private iCloud.
-- Requirements: iOS 17.0 or later. App Store listing: iPhone. Languages: Korean, English, Japanese, French. Current version 1.9.3.
+- Requirements: iOS 17.0 or later. App Store listing: iPhone. Languages: Korean, English, Japanese, French. Current version 1.9.4.
 - App Store: [SpeedEye : GPS Speedometer](https://apps.apple.com/app/id6830163705)
 - Blog: [SpeedEye on life3dp.com](https://life3dp.com/speedeye-gps-speedometer/)
 - Privacy: [#speedeye-privacy](https://life3dp.github.io/appinfo/#speedeye-privacy)
@@ -24,7 +24,7 @@ GPS speedometer and trip computer for car, motorcycle, bus, train, bicycle, and 
 LiDAR 3D scanner. Walk around an object to build a real-scale (mm) 3D model on the iPhone, check width/depth/height, view in AR, and export STL (3D printing), OBJ, or USDZ.
 
 - Price and privacy: Free, no ads, no login. Data Not Collected. Photos and 3D reconstruction stay on the device. The app does not use the network.
-- Requirements: iOS 17.0 or later. Requires an iPhone with LiDAR (iPhone 12 Pro or later Pro and Pro Max models). Languages: Korean, English, Japanese, French. Current version 1.0.1.
+- Requirements: iOS 17.0 or later. Requires an iPhone with LiDAR (iPhone 12 Pro or later Pro and Pro Max models). Languages: Korean, English, Japanese, French. Current version 1.0.2.
 - App Store: [Life3DP: 3DScan](https://apps.apple.com/app/id6846621518)
 - Blog: [Life3DP: 3DScan launch post](https://life3dp.com/3dscan-life3dp-app-store-launch/)
 - Privacy: [#scan3d-privacy](https://life3dp.github.io/appinfo/#scan3d-privacy)
@@ -35,7 +35,7 @@ LiDAR 3D scanner. Walk around an object to build a real-scale (mm) 3D model on t
 Sleep and sound-segment recorder. Records overnight audio, automatically finds louder segments, shows a swipeable timeline, groups similar sounds, supports memos, and can export clips. Recording continues while the screen is locked.
 
 - Price and privacy: Free, no ads, no login. Data Not Collected. Recordings and memos stay on the device.
-- Requirements: iOS 17.0 or later. App Store listing: iPhone. Uses the microphone and background audio. Languages: Korean, English, Japanese, French. Current version 1.0. Bundle ID: com.life3dp.sleepear.
+- Requirements: iOS 17.0 or later. App Store listing: iPhone. Uses the microphone and background audio. Languages: Korean, English, Japanese, French. Current version 1.0.2. Bundle ID: com.life3dp.sleepear.
 - App Store: [SleepEar](https://apps.apple.com/app/id6849418345)
 - Blog: [SleepEar on life3dp.com](https://life3dp.com/sleepear-sleep-sound-recorder-app/)
 - Privacy: [#sleepear-privacy](https://life3dp.github.io/appinfo/#sleepear-privacy)
@@ -47,7 +47,7 @@ Sleep and sound-segment recorder. Records overnight audio, automatically finds l
 Pass-the-device O/X party game. Modes: Solo, Fate 50:50, and Together. One shared iPhone or iPad, 1 to 20 players. Built-in topic quiz books plus custom My Quizzes stored on the device. No online play.
 
 - Price and privacy: Free, no ads, no in-app purchases, no login. Data Not Collected. Custom quiz books and character names stay on the device.
-- Requirements: iOS 17.0 or later. iPhone and iPad. Languages: Korean, English, Japanese, Spanish, Portuguese, French, German, Italian, Russian, Indonesian, Mongolian, Arabic. Current version 1.11.
+- Requirements: iOS 17.0 or later. iPhone and iPad. Languages: Korean, English, Japanese, Spanish, Portuguese, French, German, Italian, Russian, Indonesian, Mongolian, Arabic. Current version 1.12.
 - App Store: [MyOXQuiz](https://apps.apple.com/app/id6832135541)
 - Blog: [MyOXQuiz on life3dp.com](https://life3dp.com/myoxquiz-ox-quiz-party-game/)
 - Privacy: [#fatechoice-privacy](https://life3dp.github.io/appinfo/#fatechoice-privacy)
@@ -66,10 +66,10 @@ Lunar and solar birthday and anniversary D-day app. Converts Korean lunar dates 
 
 ## HowOld (몇살이지)
 
-Korean age calculator. Enter a name and birthdate to see international age (만 나이), Korean counting age (세는 나이), year age (연 나이), Korean school grade, and birthday D-day. Home Screen widgets. Fully offline. Requests no permissions. Does not show zodiac animals or 띠.
+Korean age calculator. Enter a name and birthdate to see international age (만 나이), Korean counting age (세는 나이), year age (연 나이), Korean school grade, and birthday D-day. Home Screen widgets. Users can share and import family and friends' names and birthdates through a messenger, using a link or pasted text. Age calculations run on the device. Requests no permissions. Does not show zodiac animals or 띠.
 
-- Price and privacy: Free, no ads, no login. Data Not Collected. Names and birthdates stay on the device. No internet, no iCloud sync.
-- Requirements: iOS 17.0 or later. App Store listing: iPhone. Languages: Korean, English. Current version 1.0. Currently listed on the Korea App Store.
+- Price and privacy: Free, no ads, no login. Data Not Collected. Names and birthdates are stored on the device and automatically sync to the user's personal iCloud (CloudKit). The developer cannot see them. When users choose to share, the selected information is sent directly through the messenger they choose.
+- Requirements: iOS 17.0 or later. App Store listing: iPhone. Languages: Korean, English. Current version 1.1. Currently listed on the Korea App Store.
 - App Store: [몇살이지 - 만 나이 계산기](https://apps.apple.com/kr/app/id6835062512)
 - Privacy: [#howold-privacy](https://life3dp.github.io/appinfo/#howold-privacy)
 - Support: [#support](https://life3dp.github.io/appinfo/#support)
