@@ -1,6 +1,6 @@
 # life3dp iOS Apps
 
-> Privacy-first, on-device iOS apps by life3dp. The six apps listed on the App Store are free, with no ads, no in-app purchases, and no login. HowToCut is coming soon, with no ads, no analytics, and no account. The developer does not collect personal data (App Store privacy label: Data Not Collected). When their weather feature is on, SpeedEye and TimeEye send location coordinates to Apple Weather (WeatherKit), never to the developer. Support: feelfineart@gmail.com
+> Privacy-first, on-device iOS apps by life3dp. The six apps listed on the App Store are free, with no ads, no in-app purchases, and no login. HowToCut is coming soon, with no ads, no analytics, and no account. The developer does not collect personal data (App Store privacy label: Data Not Collected). When their weather feature is on, SpeedEye and TimesEye send location coordinates to Apple Weather (WeatherKit), never to the developer. Support: feelfineart@gmail.com
 
 Base URL: https://life3dp.github.io/appinfo/
 
@@ -83,7 +83,7 @@ iOS haircut record app, coming soon to the App Store. Records haircut photos and
 - Privacy policy: [#howtocut-privacy](https://life3dp.github.io/appinfo/#howtocut-privacy) ([한국어](https://life3dp.github.io/appinfo/#howtocut-privacy-ko), [English](https://life3dp.github.io/appinfo/#howtocut-privacy-en), [日本語](https://life3dp.github.io/appinfo/#howtocut-privacy-ja), [Français](https://life3dp.github.io/appinfo/#howtocut-privacy-fr), [Deutsch](https://life3dp.github.io/appinfo/#howtocut-privacy-de), [Español](https://life3dp.github.io/appinfo/#howtocut-privacy-es), [Italiano](https://life3dp.github.io/appinfo/#howtocut-privacy-it), [Português (Brasil)](https://life3dp.github.io/appinfo/#howtocut-privacy-pt-br), [Русский](https://life3dp.github.io/appinfo/#howtocut-privacy-ru), [Bahasa Indonesia](https://life3dp.github.io/appinfo/#howtocut-privacy-id))
 - Support: [#howtocut-support](https://life3dp.github.io/appinfo/#howtocut-support) ([한국어](https://life3dp.github.io/appinfo/#howtocut-support-ko), [English](https://life3dp.github.io/appinfo/#howtocut-support-en), [日本語](https://life3dp.github.io/appinfo/#howtocut-support-ja), [Français](https://life3dp.github.io/appinfo/#howtocut-support-fr), [Deutsch](https://life3dp.github.io/appinfo/#howtocut-support-de), [Español](https://life3dp.github.io/appinfo/#howtocut-support-es), [Italiano](https://life3dp.github.io/appinfo/#howtocut-support-it), [Português (Brasil)](https://life3dp.github.io/appinfo/#howtocut-support-pt-br), [Русский](https://life3dp.github.io/appinfo/#howtocut-support-ru), [Bahasa Indonesia](https://life3dp.github.io/appinfo/#howtocut-support-id))
 
-## TimeEye
+## TimesEye (타임즈아이)
 
 iOS app, coming soon to the App Store. An always-on clock for an unused iPhone docked on a charger. 12 clock styles; date, weather, battery, and timer panels.
 
