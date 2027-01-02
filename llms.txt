@@ -1,6 +1,6 @@
 # life3dp iOS Apps
 
-> Free, privacy-first, on-device iOS apps by life3dp. All six apps are free, with no ads, no in-app purchases, and no login. The developer does not collect personal data (App Store privacy label: Data Not Collected). Support: feelfineart@gmail.com
+> Privacy-first, on-device iOS apps by life3dp. The six apps listed on the App Store are free, with no ads, no in-app purchases, and no login. HowToCut is coming soon, with no ads, no analytics, and no account. The developer does not collect personal data (App Store privacy label: Data Not Collected). Support: feelfineart@gmail.com
 
 Base URL: https://life3dp.github.io/appinfo/
 
@@ -73,6 +73,15 @@ Korean age calculator. Enter a name and birthdate to see international age (만 
 - App Store: [몇살이지 - 만 나이 계산기](https://apps.apple.com/kr/app/id6835062512)
 - Privacy: [#howold-privacy](https://life3dp.github.io/appinfo/#howold-privacy)
 - Support: [#support](https://life3dp.github.io/appinfo/#support)
+
+## HowToCut (어떻게 자를까요 / 今日はどうしますか / Comment couper ?)
+
+iOS haircut record app, coming soon to the App Store. Records haircut photos and dates, salon and stylist names, memos, family member names, and request phrases.
+
+- Privacy: All data is stored only on the device. No iCloud sync, no server, no analytics, no ads, no account. Data Not Collected. Photos are imported only through the iOS photo picker; no camera or photo library permission is requested. Deleting the app deletes the records.
+- Bundle ID: com.life3dp.howtocut
+- Privacy policy: [#howtocut-privacy](https://life3dp.github.io/appinfo/#howtocut-privacy) ([한국어](https://life3dp.github.io/appinfo/#howtocut-privacy-ko), [English](https://life3dp.github.io/appinfo/#howtocut-privacy-en), [日本語](https://life3dp.github.io/appinfo/#howtocut-privacy-ja), [Français](https://life3dp.github.io/appinfo/#howtocut-privacy-fr))
+- Support: [#howtocut-support](https://life3dp.github.io/appinfo/#howtocut-support) ([한국어](https://life3dp.github.io/appinfo/#howtocut-support-ko), [English](https://life3dp.github.io/appinfo/#howtocut-support-en), [日本語](https://life3dp.github.io/appinfo/#howtocut-support-ja), [Français](https://life3dp.github.io/appinfo/#howtocut-support-fr))
 
 ## Optional
 
